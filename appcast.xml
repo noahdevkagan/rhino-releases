@@ -3,6 +3,22 @@
     <channel>
         <title>Rhino</title>
         <item>
+            <title>0.1.58</title>
+            <pubDate>Tue, 15 Dec 2026 23:33:51 +0000</pubDate>
+            <sparkle:version>107</sparkle:version>
+            <sparkle:shortVersionString>0.1.58</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Long dictations with Whisper no longer drop phrases past the 30-second mark.
+- Settings → Output → Text cleanup now has three choices: Verbatim, Format only, and Clean up with AI. Format only adds punctuation, quotes, lists and paragraphs on your Mac without the AI model (English and Italian).
+- Rhino now speaks Italian: settings, menus, stats and the dictionary are translated, and Italian spoken punctuation works in AI apps.
+- AI cleanup can no longer change your numbers or drop a "not". If it tries, Rhino keeps your original words.
+- Auto-submit only presses Return if you're still in the same app and field. Discarding a take now cancels just that take.
+- Formatting long text is much faster and no longer freezes the app.
+]]></description>
+            <enclosure url="https://github.com/noahdevkagan/rhino-releases/releases/download/v0.1.58/Rhino-0.1.58.dmg" length="29160979" type="application/octet-stream" sparkle:edSignature="rzbzfWdDm7GZX0vbUeN9McsC1XegPZW6z2yLTkljHpM0PqpazDvrUxJPapFGFcviEusiZAjDePHlvZMbLEUiDw=="/>
+        </item>
+        <item>
             <title>0.1.57</title>
             <pubDate>Thu, 10 Dec 2026 23:42:14 +0000</pubDate>
             <sparkle:version>106</sparkle:version>
@@ -26,18 +42,6 @@
 - Home is simpler: a This week card and your last 3 dictations. History has app filters and groups dictations by day.
 ]]></description>
             <enclosure url="https://github.com/noahdevkagan/rhino-releases/releases/download/v0.1.56/Rhino-0.1.56.dmg" length="17310954" type="application/octet-stream" sparkle:edSignature="Hxbt32wuIKP6PjkfENZsCRonGL5iYxuFVnfOMDDzqmuUePWxfCTVfZ7fAfXmm2yAfxqq3J1noPD7MNdIuqPzCA=="/>
-        </item>
-        <item>
-            <title>0.1.55</title>
-            <pubDate>Mon, 23 Nov 2026 18:19:31 +0000</pubDate>
-            <sparkle:version>104</sparkle:version>
-            <sparkle:shortVersionString>0.1.55</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- New on Home: Your Rhino Wrapped. Your most-used word, favorite app, filler word, best streak, peak hour and more, with a Share button that makes an image with your invite link. New users see it fill up over their first 10 dictations.
-- Silent recordings no longer type stock phrases like "Vielen Dank." or "Gracias." in German, Spanish, French, Portuguese, Italian or Dutch.
-]]></description>
-            <enclosure url="https://github.com/noahdevkagan/rhino-releases/releases/download/v0.1.55/Rhino-0.1.55.dmg" length="17026767" type="application/octet-stream" sparkle:edSignature="ObRv9kzY8ADQQSwnYvHgHDhxk5LSCpuQhWbCUZj8W30+V/wngmSI0VFHH7DKrW1w3SmT2PKnGieDNACg2juuCw=="/>
         </item>
     </channel>
 </rss>
