@@ -3,6 +3,23 @@
     <channel>
         <title>Rhino</title>
         <item>
+            <title>0.1.59</title>
+            <pubDate>Tue, 22 Dec 2026 19:59:50 +0000</pubDate>
+            <sparkle:version>108</sparkle:version>
+            <sparkle:shortVersionString>0.1.59</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- "Press Esc to cancel" is no longer cut off in the recording bubble.
+- Rhino no longer deletes real words like "period" in "two-year period" or "colon" in "stomach, colon, and liver".
+- Numbers are more accurate: "at one point two people left" stays as words, and "one point five million" becomes 1.5 million.
+- Removing filler words no longer deletes the "mm" in measurements like 5 mm.
+- If macOS ends a recording early, for example when a mic is unplugged, what you said before that is kept.
+- Fixed a case where a recording could keep going after you let go of your shortcut.
+- Bought Rhino but lost your unlock code? The unlock screen now links to it.
+]]></description>
+            <enclosure url="https://github.com/noahdevkagan/rhino-releases/releases/download/v0.1.59/Rhino-0.1.59.dmg" length="29171649" type="application/octet-stream" sparkle:edSignature="7hmdq/I1gQQ7zs2Dr2JKayKFbrb1Txrsns/Evqz1wRJHYbs2ydQV3q3UdU5mrN11jfLpvJuZld3iWDxMOHgdDA=="/>
+        </item>
+        <item>
             <title>0.1.58</title>
             <pubDate>Tue, 15 Dec 2026 23:33:51 +0000</pubDate>
             <sparkle:version>107</sparkle:version>
@@ -30,18 +47,6 @@
 - Settings → Models no longer lists the Hebrew model. If you already downloaded it, it keeps working.
 ]]></description>
             <enclosure url="https://github.com/noahdevkagan/rhino-releases/releases/download/v0.1.57/Rhino-0.1.57.dmg" length="29095375" type="application/octet-stream" sparkle:edSignature="/5QJyuxpmYLXZcOdElwafRJ9h7wN6sCaFQssOAf+tI8NDhP7DflpNhvEs/waMuzA0CqLbfj99y7eXeJHOXPHDg=="/>
-        </item>
-        <item>
-            <title>0.1.56</title>
-            <pubDate>Tue, 24 Nov 2026 20:10:29 +0000</pubDate>
-            <sparkle:version>105</sparkle:version>
-            <sparkle:shortVersionString>0.1.56</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- History and Stats now have their own tabs. Stats shows your words, time saved, streak, top apps and your Wrapped for this week, this month, this year or all time, compared with the period before, and you can share any of them.
-- Home is simpler: a This week card and your last 3 dictations. History has app filters and groups dictations by day.
-]]></description>
-            <enclosure url="https://github.com/noahdevkagan/rhino-releases/releases/download/v0.1.56/Rhino-0.1.56.dmg" length="17310954" type="application/octet-stream" sparkle:edSignature="Hxbt32wuIKP6PjkfENZsCRonGL5iYxuFVnfOMDDzqmuUePWxfCTVfZ7fAfXmm2yAfxqq3J1noPD7MNdIuqPzCA=="/>
         </item>
     </channel>
 </rss>
